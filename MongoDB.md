@@ -69,7 +69,7 @@ db.collection.find({ field: "value" }).explain("executionStats")
 ```
 This will return a detailed report on the query execution, including which indexes were used and how efficient they were (https://www.mongodb.com/docs/manual/tutorial/measure-index-use/) (https://www.mongodb.com/docs/manual/reference/explain-results/)
 
-### Using MongoSh
+# Using MongoSh
 - use **cmd** or **powershell**
 #### Common commands
 - `mongosh` to activate the MongoDB Shell
