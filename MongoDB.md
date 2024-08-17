@@ -68,21 +68,3 @@ Or, you can append the explain method to a query:
 db.collection.find({ field: "value" }).explain("executionStats")
 ```
 This will return a detailed report on the query execution, including which indexes were used and how efficient they were (https://www.mongodb.com/docs/manual/tutorial/measure-index-use/) (https://www.mongodb.com/docs/manual/reference/explain-results/)
-
-# Using MongoSh
-- use **cmd** or **powershell**
-#### Common commands
-- `mongosh` to activate the MongoDB Shell
-- `show dbs`
-- `show collections`
-- `use pernis` or `use <database-name>`
-#### Loading last 3 months of data
-```
-var currentDate = new Date();
-var threeMonthsAgo = new Date();
-threeMonthsAgo.setMonth(currentDate.getMonth() - 3);
-
-db.telemetry.find({measured_timestamp_utc: { $gte: threeMonthsAgo }});
-```
-Get stats
-`db.telemetry.find({measured_timestamp_utc: { $gte: threeMonthsAgo }}).explain('executionStats');`
