@@ -1,4 +1,4 @@
-# Common queries when using MongoDB Compass for Pernis
+## Common queries when using MongoDB Compass for Pernis
 1. when checking if latest documents have been inserted with `measured_timestamp_utc`
 ```
 {
