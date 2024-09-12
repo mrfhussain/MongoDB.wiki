@@ -7,3 +7,14 @@
   }
 }
 ```
+
+2. Deleting the last 2 hours of data in a collection
+```
+{
+  "measured_timestamp_utc": {
+    "$gte": new Date(Date.now() - 2 * 60 * 60 * 1000)
+  }
+}
+
+# Then press the delete button and it will delete all entries 
+```
