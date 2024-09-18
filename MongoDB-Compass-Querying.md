@@ -18,3 +18,18 @@
 
 # Then press the delete button and it will delete all entries 
 ```
+
+## Querying with Arrays
+```
+{ 
+	"metadata.name": {
+		$in: ["UpwardFlexPrice",
+        "DownwardFlexPrice"]
+	},
+	"values": {
+    $elemMatch: {
+      "value": { $ne: 0 }
+    }
+  }
+}
+```
