@@ -22,13 +22,13 @@
 ## Querying with Arrays
 ```
 { 
-	"metadata.name": {
-		$in: ["UpwardFlexPrice",
-        "DownwardFlexPrice"]
+ "metadata.name": {
+  $in: ["UpwardFlexPrice",
+   "DownwardFlexPrice"]
 	},
-	"values": {
-    $elemMatch: {
-      "value": { $ne: 0 }
+ "values": {
+  $elemMatch: {
+   "value": { $ne: 0 }
     }
   }
 }
